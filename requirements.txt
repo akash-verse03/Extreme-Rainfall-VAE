@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+xarray
+imdlib
+
+torch
+torchvision
+
+scikit-learn
+scikit-image
+scipy
